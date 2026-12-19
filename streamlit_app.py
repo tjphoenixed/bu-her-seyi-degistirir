@@ -85,7 +85,7 @@ sorular = [
             "A) Birkaç aydan uzun süredir.",
             "B) Birkaç haftadır.",
             "C) Birkaç gündür.",
-            "D) İlk gördüğüm andan beri."
+            "D) Yeni gördüm ve şimdi istiyorum."
         ],
         "puanlar": [4, 3, 2, 0]
     },
@@ -138,10 +138,10 @@ sorular = [
         "kategori": "Alternatifler",
         "soru": "11. İhtiyacınızı karşılamak için mevcut bir giysinizi onarmak veya dönüştürmek mümkün mü?",
         "secenekler": [
-            "A) Evet, kesinlikle.",
-            "B) Muhtemelen.",
-            "C) Pek mümkün görünmüyor.",
-            "D) Hayır, mümkün değil."
+            "A) Hayır, mümkün değil.",
+            "B) Pek mümkün görünmüyor.",
+            "C) Muhtemelen.",
+            "D) Evet, kesinlikle."
         ],
         "puanlar": [0, 1, 3, 4]
     },
