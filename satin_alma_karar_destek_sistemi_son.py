@@ -518,18 +518,18 @@ elif st.session_state.stage == "result":
         title = "Satın alma kararını sürdürebilirsin"
         advice = (
             "Ürün belirgin bir ihtiyacı karşılıyor ve kullanım planın güçlü görünüyor. "
-            "Satın almadan önce kumaş, işçilik ve bakım bilgilerini kontrol et; "
-            "kalite ve fiyat beklentini karşılıyorsa kararını sürdürebilirsin."
+            "Satın almadan önce kumaş, işçilik ve bakım bilgilerini kontrol edin; "
+            "kalite ve fiyat beklentinizi karşılıyorsa kararınızı sürdürebilirsiniz."
         )
     elif total_score >= 60:
         title = "Başka alternatifleri gözden geçir"
         advice = (
-            "Kararını destekleyen noktalar var; ancak bazı belirsizlikler sürüyor. "
-            "Benzer ürünleri fiyat, kalite ve kullanım ömrü açısından karşılaştır. "
-            "İhtiyacından emin olmadan satın alma."
+            "Kararınızı destekleyen noktalar var; ancak bazı belirsizlikler sürüyor. "
+            "Benzer ürünleri fiyat, kalite ve kullanım ömrü açısından karşılaştırın. "
+            "İhtiyacınızdan emin olmadan satın almayın."
         )
     elif total_score >= 40:
-        title = "Kararınızı gözden geçirin"
+        title = "Kararını gözden geçir"
         advice = (
             "Satın alma isteğiniz ihtiyaçtan çok anlık ilgi veya dış etkenlerden "
             "kaynaklanıyor olabilir. Ürünü hemen almayın. Bir süre bekleyin ve "
@@ -538,9 +538,9 @@ elif st.session_state.stage == "result":
     else:
         title = "Bu ürüne ihtiyacın yok"
         advice = (
-            "Yanıtların, bu alışveriş için güçlü bir ihtiyaç bulunmadığını gösteriyor. "
-            "Satın almayın; gardırobundaki benzer ürünleri kullan ve gerekirse "
-            "onarım, takas veya ikinci el seçeneklerini değerlendir."
+            "Yanıtlarınız, bu alışveriş için güçlü bir ihtiyaç bulunmadığını gösteriyor. "
+            "Satın almayın; gardırobunuzdaki benzer ürünleri kullanın ve gerekirse "
+            "onarım, takas veya ikinci el seçeneklerini değerlendirin."
         )
 
     st.markdown(
