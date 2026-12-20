@@ -506,8 +506,8 @@ elif st.session_state.stage == "result":
     st.markdown("## Değerlendirme Sonucu")
     st.markdown(
         f"""<div class="result-card">
-        <div style="font-size:1.1rem;font-weight:800;color:#34483C">Bilinçli Satın Alma Değerlendirme Puanı</div>
-        <div style="font-size:3.2rem;font-weight:900;color:#6B572B">{total_score}<span style="font-size:1.2rem"> / 100</span></div>
+        <div style="font-size:1.1rem;font-weight:800;color:#49351F">Bilinçli Satın Alma Değerlendirme Puanı</div>
+        <div style="font-size:3.2rem;font-weight:900;color:#49351F">{total_score}<span style="font-size:1.2rem"> / 100</span></div>
         <div style="color:#493F2B">Puan, on soruya verilen yanıtların ağırlıklı toplamına dayanmaktadır.</div>
         </div>""",
         unsafe_allow_html=True,
@@ -515,50 +515,39 @@ elif st.session_state.stage == "result":
     st.progress(total_score / 100)
 
     if total_score >= 80:
-        title = "Satın Alma Gerekçesi Görece Güçlü"
+        title = "Satın alma kararını sürdürebilirsin"
         advice = (
-            "Yanıtlar; ürün ihtiyacının belirgin olduğunu, kullanım planının görece uzun vadeli "
-            "kurulduğunu ve bütçe ile ürün özelliklerinin birlikte değerlendirildiğini göstermektedir. "
-            "Bu görünüm, satın alma kararının ihtiyaç temelli ve araştırmaya dayalı olma olasılığını "
-            "artırır. Karar öncesinde ürünün kumaş içeriği, dikiş ve işçilik kalitesi, bakım koşulları "
-            "ile iade ve onarım olanakları da incelenmelidir. Bu ölçütler de uygun bulunduğunda "
-            "satın alma gerekçesi daha tutarlı hale gelecektir."
+            "Ürün belirgin bir ihtiyacı karşılıyor ve kullanım planın güçlü görünüyor. "
+            "Satın almadan önce kumaş, işçilik ve bakım bilgilerini kontrol et; "
+            "kalite ve fiyat beklentini karşılıyorsa kararını sürdürebilirsin."
         )
     elif total_score >= 60:
-        title = "Bazı Değişkenlerin Yeniden Değerlendirilmesi Önerilir"
+        title = "Başka alternatifleri gözden geçir"
         advice = (
-            "Yanıtlar, satın alma kararını destekleyen bazı unsurlar bulunduğunu; ancak ihtiyaç, "
-            "kullanım sıklığı, maliyet veya ürün bilgisi başlıklarından en az birinde belirsizlik "
-            "olabileceğini göstermektedir. Benzer ürünlerin mevcut gardıroptaki işlevi, ürünün farklı "
-            "kombinlerde kullanılabilirliği ve tahmini kullanım süresi yeniden ele alınmalıdır. "
-            "Alternatif ürünlerin fiyat ve kalite bakımından karşılaştırılması, kararın daha sağlam "
-            "bir temele oturmasına yardımcı olabilir. Belirsizlikler giderilmeden kararın ertelenmesi "
-            "değerlendirilebilir."
+            "Kararını destekleyen noktalar var; ancak bazı belirsizlikler sürüyor. "
+            "Benzer ürünleri fiyat, kalite ve kullanım ömrü açısından karşılaştır. "
+            "İhtiyacından emin olmadan satın alma."
         )
     elif total_score >= 40:
-        title = "Satın Alma Kararı Öncesinde Ek Değerlendirme Gerekli"
+        title = "Kararınızı gözden geçirin"
         advice = (
-            "Yanıtlar, satın alma isteğinin ihtiyaçtan bağımsız etkenlerden veya kısa süreli ilgiden "
-            "etkilenebileceğine işaret etmektedir. Ürünün hangi somut ihtiyacı karşılayacağı, ne sıklıkla "
-            "kullanılacağı ve mevcut ürünlerle nasıl bir işlevsel fark yaratacağı açıklığa "
-            "kavuşturulmalıdır. Reklam, sosyal medya veya indirim gibi dış etkenlerin karar üzerindeki "
-            "rolünü yeniden değerlendirmek yararlı olacaktır. Ürünü belirli bir süre bekleme listesinde "
-            "tutmak ve bu sürenin sonunda ihtiyacın devam edip etmediğini kontrol etmek daha ölçülü "
-            "bir karar süreci sağlayabilir."
+            "Satın alma isteğiniz ihtiyaçtan çok anlık ilgi veya dış etkenlerden "
+            "kaynaklanıyor olabilir. Ürünü hemen almayın. Bir süre bekleyin ve "
+            "gerçekten ihtiyaç duyup duymadığınızı yeniden değerlendirin."
         )
     else:
-        title = "Mevcut Bulgular Satın Alma Kararını Desteklemiyor"
+        title = "Bu ürüne ihtiyacın yok"
         advice = (
-            "Yanıtlar, ürün için belirgin bir ihtiyaç veya yeterince net bir kullanım planı "
-            "bulunmadığını ve satın alma kararının bütçe, alternatifler ya da ürün bilgisi açısından "
-            "yeterince temellendirilmediğini göstermektedir. Bu koşullarda satın almayı ertelemek, "
-            "mevcut gardıroptaki benzer parçaları yeniden değerlendirmek ve ürünün sağlayacağı "
-            "işlevsel katkıyı belirlemek uygun olabilir. İkinci el edinme, onarım, ödünç alma veya "
-            "takas gibi seçenekler de incelenebilir. İhtiyaç ve kullanım gerekçesi netleşmeden verilen "
-            "kararlar, ürünün kısa sürede kullanılmaması riskini artırabilir."
+            "Yanıtların, bu alışveriş için güçlü bir ihtiyaç bulunmadığını gösteriyor. "
+            "Satın almayın; gardırobundaki benzer ürünleri kullan ve gerekirse "
+            "onarım, takas veya ikinci el seçeneklerini değerlendir."
         )
 
-    st.markdown(f"### {title}")
+    st.markdown(
+        f"""<div style="font-size:2rem;line-height:1.18;font-weight:850;
+        color:#49351F;margin:1.3rem 0 .85rem 0;">{title}</div>""",
+        unsafe_allow_html=True,
+    )
     st.write(advice)
 
     st.markdown("### Satın Alma Öncesi Değerlendirme Ölçütleri")
